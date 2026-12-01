@@ -1,0 +1,15 @@
+# CodeRabbit config: https://docs.coderabbit.ai/guides/configure-coderabbit
+language: en-US
+reviews:
+  profile: chill
+  request_changes_workflow: false
+  high_level_summary: true
+  poem: false
+  auto_review:
+    enabled: true
+    drafts: false
+  path_instructions:
+    - path: "src/**/*.ts"
+      instructions: "Check for input validation, floating point money math, and missing error handling."
+    - path: "test/**/*.ts"
+      instructions: "Make sure edge cases are covered, not just the happy path."
